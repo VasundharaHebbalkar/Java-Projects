@@ -1,4 +1,4 @@
-package CountTheNumberOfObjectsUsingStatic;
+	package CountTheNumberOfObjectsUsingStatic;
 
 public class Count {
 
@@ -13,6 +13,7 @@ public class Count {
 		Count c1 = new Count();
 		Count c2 = new Count();
 		
+		System.out.println("Count objects:"+count);
 		
 	}
 }
